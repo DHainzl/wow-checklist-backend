@@ -1,4 +1,4 @@
-FROM openjdk:14
+FROM eclipse-temurin:17-jre
 #VOLUME /tmp
 #ARG JAR_FILE
 COPY target/wow-checklist-backend-*.jar app.jar
