@@ -21,7 +21,8 @@ public class WowChecklistBackendApplication extends WebSecurityConfigurerAdapter
 			"/",
 			"/login**",
 			"/logout**",
-			"/redirect**"
+			"/redirect**",
+			"/healthz/**"
 	};
 
 	@Override

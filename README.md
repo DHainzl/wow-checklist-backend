@@ -43,3 +43,4 @@ A build is done automatically via github workflows. Check .github/workflows/ for
 * `/login` -> does the OAuth2 workflow and returns to `${app.return-urls}`.
 * `/api/characters/<region>` -> Lists all WoW characters of the authenticated user in `<region>`.
 * `/api/<region>/<realm>/<name>/profile` -> Returns information about the given character.
+* `/healthz/liveness` -> Liveness check, no login required. `/healthz/readiness` and the overall `/healthz` are available too.
