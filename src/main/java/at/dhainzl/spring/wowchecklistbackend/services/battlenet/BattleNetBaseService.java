@@ -50,9 +50,7 @@ public class BattleNetBaseService {
             .get()
             .uri(new URI(url))
             .header("Authorization", "Bearer " + token)
-            .exchange()
-            .block()
-            .bodyToMono(resultClass)
+            .exchangeToMono(response -> response.bodyToMono(resultClass))
             .block();
     }
 }
